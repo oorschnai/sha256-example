@@ -23,3 +23,4 @@ In the Apps staging panel, create a backend App from this Git repository.
 Choose the Dockerfile at the repository root and port 8080 if the panel asks.
 After the deploy succeeds, open the App URL and look for
 `sha256-git-commit-ok`. Compare the deployed commit with `git rev-parse HEAD`.
+
